@@ -8,10 +8,7 @@ venv*/
 env/
 
 # Local configuration and tooling
-.env
-.env.*
 .idea/
-.vscode/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -22,3 +19,5 @@ result.csv
 output.csv
 *.xlsx
 playwright/.cache/
+config.bat
+node_modules

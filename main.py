@@ -9,6 +9,8 @@ import argparse
 import time
 import os
 
+import utils.transport
+import utils.session
 EMAIL_REGEX = r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}'
 IGNORED_EXTENSIONS = ('.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.pdf', '.css', '.js', '.ts', '.ico')
 IGNORED_DOMAINS = (
